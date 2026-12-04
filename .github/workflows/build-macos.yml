@@ -64,7 +64,6 @@ jobs:
           name: VivaDictaMac-macOS-arm64
           path: VivaDictaMac-macOS-arm64.zip
           if-no-files-found: error
-          retention-days: 14
 
       - name: Upload build log on failure
         if: failure()
